@@ -1,0 +1,54 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTracking.server.AppHost", "CargoTracking.server.AppHost\CargoTracking.server.AppHost.csproj", "{F5CC2F25-364F-9919-E364-BA98BDBA3CE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTracking.server.Application", "CargoTracking.server.Application\CargoTracking.server.Application.csproj", "{6AA629BC-829C-1EDC-39A3-61DC9FA6C04B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTracking.server.Domain", "CargoTracking.server.Domain\CargoTracking.server.Domain.csproj", "{E7B0FDE5-20D4-A183-9A58-845F4BAD5E91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTracking.server.Infrastructure", "CargoTracking.server.Infrastructure\CargoTracking.server.Infrastructure.csproj", "{D79C4B2A-56A3-7CC0-5B1F-2A8225C21AFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTracking.server.ServiceDefaults", "CargoTracking.server.ServiceDefaults\CargoTracking.server.ServiceDefaults.csproj", "{88F38EF3-FF52-A2F0-27FE-6A940773B576}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTracking.server.WebAPI", "CargoTracking.server.WebAPI\CargoTracking.server.WebAPI.csproj", "{44E03322-3C9A-B338-F1BB-6C7C07D2FDE8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5CC2F25-364F-9919-E364-BA98BDBA3CE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5CC2F25-364F-9919-E364-BA98BDBA3CE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5CC2F25-364F-9919-E364-BA98BDBA3CE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5CC2F25-364F-9919-E364-BA98BDBA3CE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AA629BC-829C-1EDC-39A3-61DC9FA6C04B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AA629BC-829C-1EDC-39A3-61DC9FA6C04B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AA629BC-829C-1EDC-39A3-61DC9FA6C04B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AA629BC-829C-1EDC-39A3-61DC9FA6C04B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7B0FDE5-20D4-A183-9A58-845F4BAD5E91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7B0FDE5-20D4-A183-9A58-845F4BAD5E91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7B0FDE5-20D4-A183-9A58-845F4BAD5E91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7B0FDE5-20D4-A183-9A58-845F4BAD5E91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D79C4B2A-56A3-7CC0-5B1F-2A8225C21AFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D79C4B2A-56A3-7CC0-5B1F-2A8225C21AFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D79C4B2A-56A3-7CC0-5B1F-2A8225C21AFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D79C4B2A-56A3-7CC0-5B1F-2A8225C21AFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88F38EF3-FF52-A2F0-27FE-6A940773B576}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88F38EF3-FF52-A2F0-27FE-6A940773B576}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88F38EF3-FF52-A2F0-27FE-6A940773B576}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88F38EF3-FF52-A2F0-27FE-6A940773B576}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44E03322-3C9A-B338-F1BB-6C7C07D2FDE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44E03322-3C9A-B338-F1BB-6C7C07D2FDE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44E03322-3C9A-B338-F1BB-6C7C07D2FDE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44E03322-3C9A-B338-F1BB-6C7C07D2FDE8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E01A8A72-5784-43BB-949E-BD662588395E}
+	EndGlobalSection
+EndGlobal
